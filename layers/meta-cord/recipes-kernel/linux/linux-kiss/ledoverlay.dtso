@@ -17,10 +17,18 @@
 
 &{am33xx_pinmux} {
 
+    // Configure pins p9_17 and p9_18 to be used for i2c1 device (mode 2)
     i2c1_pins: i2c1-pins {
         pinctrl-single,pins = <
             AM33XX_PADCONF(AM335X_PIN_SPI0_D1, PIN_INPUT_PULLUP, MUX_MODE2)     /* spi0_d1.i2c1_sda */
             AM33XX_PADCONF(AM335X_PIN_SPI0_CS0, PIN_INPUT_PULLUP, MUX_MODE2)    /* spi0_cs0.i2c1_scl */
+        >;
+    };
+
+    // Configure pin p9_13 to be used for gpio0 31 (mode 7)
+    dtled_pins: dtled-pins {
+        pinctrl-single,pins = <
+            AM33XX_PADCONF(AM335X_PIN_GPMC_WPN, PIN_OUTPUT_PULLDOWN, MUX_MODE7)    /* gpmc_wpn.gpio0_31 */
         >;
     };
 };
@@ -77,6 +85,9 @@
 
         // Use the driver with the matching "compatible", in this case "cord,dtled"
         compatible = "cord,dtled";
+
+        pinctrl-names = "default";
+        pinctrl-0 = <&dtled_pins>;
 
         led6 {
             label = "dtled:red:user";
