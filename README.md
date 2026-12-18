@@ -91,6 +91,9 @@ bitbake -s
 
 # Show variables and where variables are set
 bitbake -e cord-image
+
+# Building only the kernel
+bitbake virtual/kernel
 ```
 
 ### Working with sub make module

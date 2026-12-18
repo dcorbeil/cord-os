@@ -6,7 +6,7 @@ HOMEPAGE = "https://github.com/dcorbeil/cord-km"
 SRC_URI = "git://github.com/dcorbeil/cord-km.git;protocol=https;branch=main"
 LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda2f7b4f302"
 
-SRCREV = "14645e2362405f567364dbe9080e6220d63a899e"
+SRCREV = "64154700c21463a0675c27161a8006ef2b3a98d0"
 
 inherit module
 

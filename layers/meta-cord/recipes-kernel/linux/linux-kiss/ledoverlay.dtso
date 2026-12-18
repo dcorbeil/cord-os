@@ -70,15 +70,14 @@
 // https://www.kernel.org/doc/Documentation/devicetree/overlay-notes.txt
 &{/} {
 
-    extleds {
-        compatible = "gpio-leds";
+    // extleds {
+    //     compatible = "gpio-leds";
 
-        extled1 {
-            label = "gpio_expander:red:user";
-            // The gpio expander is a current sink so it's active low
-            gpios = <&pcf8575 7 GPIO_ACTIVE_LOW>;
-        };
-    };
+    //     myled {
+    //         label = "gpioleds:red:pcf8575";
+    //         gpios = <&pcf8575 0 GPIO_ACTIVE_LOW>;
+    //     };
+    // };
 
     // Create a new cordleds node
     cordleds {
@@ -92,6 +91,11 @@
         led6 {
             label = "dtled:red:user";
             gpios = <&gpio0 31 GPIO_ACTIVE_HIGH>;
+        };
+
+        myled {
+            label = "dtled:red:pcf8575";
+            gpios = <&pcf8575 0 GPIO_ACTIVE_LOW>;
         };
 
     };

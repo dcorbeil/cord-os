@@ -24,8 +24,18 @@ CORE_IMAGE_EXTRA_INSTALL += "nano openssh sl"
 # My own kernel modules
 CORE_IMAGE_EXTRA_INSTALL += "kernel-module-hello-world kernel-module-dtled"
 
+# Used for userspace access to GPIO
+# libgpiod-tools are command tools like gpiodetect, gpioinfo
+CORE_IMAGE_EXTRA_INSTALL += "libgpiod libgpiod-tools"
+
+CORE_IMAGE_EXTRA_INSTALL += "evtest"
+
 # Bunch of fun useful commands
 CORE_IMAGE_EXTRA_INSTALL += "packagegroup-core-full-cmdline-utils"
+
+# Library that gives users a C api to configure a usb_gadget through configfs
+# TODO: Check what libusbgx-config does and if it's needed. I don't think it is
+CORE_IMAGE_EXTRA_INSTALL += "libusbgx"
 
 # TODO: This belongs in a dev image
 CORE_IMAGE_EXTRA_INSTALL += "i2c-tools"
