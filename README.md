@@ -80,6 +80,8 @@ MACHINE=qemuarm bitbake cord-image
 runqemu qemuarm nographic
 ```
 
+## Helpful little tricks
+
 Various helpful commands
 
 ```shell
@@ -94,6 +96,14 @@ bitbake -e cord-image
 
 # Building only the kernel
 bitbake virtual/kernel
+```
+
+To get an idea of what the target `rootfs` would look like before flashing on the SD card, the
+following can be inspected. This is for the `beaglebone_black` flavor of `cord-image`, replace
+according to the target and image being worked on
+
+```
+ls -al build/tmp-glibc/work/beaglebone_black-oe-linux-gnueabi/cord-image/1.0/rootfs/
 ```
 
 ### Working with sub make module

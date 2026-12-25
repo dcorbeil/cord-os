@@ -34,8 +34,12 @@ CORE_IMAGE_EXTRA_INSTALL += "evtest"
 CORE_IMAGE_EXTRA_INSTALL += "packagegroup-core-full-cmdline-utils"
 
 # Library that gives users a C api to configure a usb_gadget through configfs
-# TODO: Check what libusbgx-config does and if it's needed. I don't think it is
 CORE_IMAGE_EXTRA_INSTALL += "libusbgx"
+
+# Install the busybox flavor of inittab
+CORE_IMAGE_EXTRA_INSTALL += "busybox-inittab"
+# Pre-built ifupdown init scripts. It comes with some nfs stuff that I don't need
+CORE_IMAGE_EXTRA_INSTALL += "init-ifupdown"
 
 # TODO: This belongs in a dev image
 CORE_IMAGE_EXTRA_INSTALL += "i2c-tools"
