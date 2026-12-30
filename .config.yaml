@@ -28,7 +28,7 @@ repos:
       meta:
 
   meta-arm:
-    url: "git://git.yoctoproject.org/meta-arm"
+    url: "https://git.yoctoproject.org/meta-arm"
     path: layers/third-party/meta-arm
     branch: scarthgap
     layers:
@@ -36,7 +36,7 @@ repos:
       meta-arm:
 
   meta-openembedded:
-    url: http://git.openembedded.org/meta-openembedded
+    url: "https://git.openembedded.org/meta-openembedded"
     path: layers/third-party/meta-openembedded
     branch: scarthgap
     layers:
